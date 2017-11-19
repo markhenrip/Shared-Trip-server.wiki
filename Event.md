@@ -49,8 +49,8 @@ Response body:
         "description": <e.g means of transportation> (string)
         "total_cost": <travel/accomodation costs> (int)
         "spots": <total number of free spots> (int)
-        "start_date": <yyyy-MM-dd> (string)
-        "end_date": <yyyy-MM-dd> (string)
+        "start_date": <yyyy-MM-dd hh:mm:ss> (string)
+        "end_date": <yyyy-MM-dd hh:mm:ss> (string)
         "private": <0 if no, 1 if yes> (int)
         "event_picture": <base64 encoded image or image uri> (string)
     }
@@ -70,8 +70,8 @@ Response body:
         "description": <e.g means of transportation> (string)
         "total_cost": <travel/accomodation costs> (int)
         "spots": <total number of free spots> (int)
-        "start_date": <yyyy-MM-dd> (string)
-        "end_date": <yyyy-MM-dd> (string)
+        "start_date": <yyyy-MM-dd hh:mm:ss> (string)
+        "end_date": <yyyy-MM-dd hh:mm:ss> (string)
         "private": <0 if no, 1 if yes> (int)
         "event_picture": <base64 encoded image or image uri> (string)
     }
