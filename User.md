@@ -1,5 +1,8 @@
 The endpoint goup responsible for most user-related and some user-initiated operations. 
+
 All routes must be prefixed by `<our server address>/api/v1/`.
+
+The responses are all JSON.
 
 # POST .../user
 Creates the user. Currently only based on facebook information. if user already exists, then updates their information according to body. 
