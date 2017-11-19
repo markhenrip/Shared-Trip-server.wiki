@@ -5,6 +5,7 @@ All routes must be prefixed by `<our server address>/api/v1/`.
 Creates an event.
 
 Request body:
+
     {
         "user": <admin id> (int)
         "location": <destination address> (string <=50)
@@ -18,6 +19,7 @@ Request body:
     }
 
 Response body:
+
     {
         "event_id": <id of newly created event> (int)
     }
