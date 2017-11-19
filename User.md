@@ -48,3 +48,89 @@ Response body:
         "user_pic": <user's profile picture URI>(string)
     }
 
+# GET user/{userId}/browse
+Returns the events that user sees in their Browse Events view. `approved`, `banned` and `pending` are mutually exclusive. 
+
+Response body: 
+
+    {
+        [array of Events]
+    }
+
+Event:
+ 
+    {
+        "admin_id": <admin id> (int)
+        "location": <destination address> (string)
+        "name": <name of the trip> (string)
+        "description": <e.g means of transportation> (string)
+        "total_cost": <travel/accomodation costs> (int)
+        "spots": <total number of free spots> (int)
+        "start_date": <yyyy-MM-dd> (string)
+        "end_date": <yyyy-MM-dd> (string)
+        "private": <0 if no, 1 if yes> (int)
+        "file": <base64 encoded image or plain URI> (string)
+        "approved": <1 if yes, 0 otherwise>(int)
+        "pending": <1 if yes, 0 otherwise>(int)
+        "banned": <1 if yes, 0 otherwise>(int)
+    }
+
+# GET user/{userId}/event/{eventId}/status
+Returns an event's approval/ownership status for the user specified. 
+
+Response body:
+
+    {
+        "is_admin": <1 if user is event's admin, 0 otherwise>(int)
+        "approved": <1 if yes, 0 otherwise>(int)
+        "banned": <1 if yes, 0 otherwise>(int)
+    }
+
+# GET user/{userId}/joined
+Returns the events which the user has requested to join. 
+
+Response body: 
+
+    {
+        [array of Events]
+    }
+
+Event:
+ 
+    {
+        "user": <admin id> (int)
+        "location": <destination address> (string)
+        "name": <name of the trip> (string)
+        "description": <e.g means of transportation> (string)
+        "total_cost": <travel/accomodation costs> (int)
+        "spots": <total number of free spots> (int)
+        "start_date": <yyyy-MM-dd> (string)
+        "end_date": <yyyy-MM-dd> (string)
+        "private": <0 if no, 1 if yes> (int)
+        "file": <base64 encoded image or plain URI> (string)
+    }
+
+# PUT user/{userId}
+Updates the specified user's description and/or birthday. Either or both must be present. 
+
+Request body:
+
+    {
+        [optional] "description": <the user profile description>(string <=100)
+        [optional] "birthday:" <yyyy-MM-dd>(string)
+    }
+
+# DELETE user/{userId}/event/{eventId}
+Takes down the user's join request or approved participation from an event. If the user is banned, returns an error message. 
+
+Response body (debugging only):
+
+    {
+        "is_admin":<1 if the user was the admin, 0 otherwise>(int)
+    {
+
+Error response body (status code 200 for now):
+
+    {
+        "error":"banned"
+    {
