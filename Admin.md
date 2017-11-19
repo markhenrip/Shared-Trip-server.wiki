@@ -43,7 +43,7 @@ User:
         "user_pic": <user's profile picture URI>(string)
     }
 
-# PUT admin/{userId}/approve
+# PUT admin/approve
 Approves the user joining an event. Returns nothing. If join request does not exist, does nothing. 
 
 Request body:
@@ -53,7 +53,7 @@ Request body:
         "user": <user id>(int)
     }
 
-# PUT admin/{userId}/ban
+# PUT admin/ban
 declines the user joining an event and bans them from the event. Returns nothing. If join request does not exist, does nothing. 
 
 Request body:
