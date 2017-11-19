@@ -111,7 +111,7 @@ Event:
     }
 
 # PUT user/{userId}
-Updates the specified user's description and/or birthday. Either or both must be present. 
+Updates the specified user's description and/or birthday. Either or both must be present. Returns nothing. 
 
 Request body:
 
