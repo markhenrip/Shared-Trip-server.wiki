@@ -33,7 +33,7 @@ Response body:
         "name": <user's name>(string)
         "gender": <user's gender>(string)
         "birthdate": <user's birthday, null by default>(string)
-        "user_desc": <user's description>(string <=100, null by default)
+        "user_desc": <user's description>(string, null by default)
         "user_pic": <user's profile picture URI>(string)
     }
 
