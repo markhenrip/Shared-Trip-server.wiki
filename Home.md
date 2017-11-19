@@ -1,6 +1,6 @@
 Welcome to the Shared-Trip-server wiki!
 
-Will use this wiki as API doc. Links and table of contents coming soon. 
+Will use this wiki as API doc. Links and table of contents are being constantly updated.
 
 # Event
 POST [Create an event](https://github.com/markhenrip/Shared-Trip-server/wiki/Event#post-event)
