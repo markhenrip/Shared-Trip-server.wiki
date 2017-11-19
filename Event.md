@@ -26,6 +26,15 @@ Response body:
         "event_id": <id of newly created event> (int)
     }
 
+# POST .../event/{eventId}/join
+Creates an event join request that then needs to be either approved or rejected (banned) by admin. Returns nothing. If the same request already exists, creates nothing.
+
+Request body:
+
+    {
+        "user": <participator id> (int)
+    }
+
 # GET .../event/{eventId}
 Returns information about the event with given id.
 NB! The string value of `event_picture` might be very long, depending on file size and format.
