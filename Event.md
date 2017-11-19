@@ -26,7 +26,6 @@ Response body:
         "event_id": <id of newly created event> (int)
     }
 
-
 # GET .../event/{eventId}
 Returns information about the event with given id.
 NB! The string value of `event_picture` might be very long, depending on file size and format.
@@ -47,6 +46,26 @@ Response body:
         "event_picture": <base64 encoded image or image uri> (string)
     }
 
+# GET .../event/search?name={namePart}&location={locationPart}
+Searches for events that have {namePart} in their name and/or {locationPart} in their destination address. Case-insensitive. 
+
+Must specify either one or both parameters. In case both are present, only results that meet both criteria are shown. 
+
+Response body:
+
+    {
+        "event_id": <id of newly created event> (int)
+        "admin_id": <id of event admin> (int)
+        "location": <destination address> (string)
+        "name": <name of the trip> (string)
+        "description": <e.g means of transportation> (string)
+        "total_cost": <travel/accomodation costs> (int)
+        "spots": <total number of free spots> (int)
+        "start_date": <yyyy-MM-dd> (string)
+        "end_date": <yyyy-MM-dd> (string)
+        "private": <0 if no, 1 if yes> (int)
+        "event_picture": <base64 encoded image or image uri> (string)
+    }
 
 # PUT .../event/{eventId}
 Changes the data of an existing event based on request body. Returns nothing. 
