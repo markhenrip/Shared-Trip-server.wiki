@@ -34,3 +34,13 @@ GET [The events which the user has requested to join or successfullyjoined](http
 PUT [Update the user's profile description or birthday](https://github.com/markhenrip/Shared-Trip-server/wiki/User#put-useruserid)
 
 DELETE [Leave an event](https://github.com/markhenrip/Shared-Trip-server/wiki/User#delete-useruserideventeventid)
+
+# Admin
+
+GET [Events where current user is admin](https://github.com/markhenrip/Shared-Trip-server/wiki/Admin#get-adminuseridevents)
+
+GET [Pending join requests for an event](https://github.com/markhenrip/Shared-Trip-server/wiki/Admin#get-adminuserideventeventidpending)
+
+PUT [Approve user](https://github.com/markhenrip/Shared-Trip-server/wiki/Admin#put-adminapprove)
+
+PUT [Decline and ban user](https://github.com/markhenrip/Shared-Trip-server/wiki/Admin#put-adminban)
