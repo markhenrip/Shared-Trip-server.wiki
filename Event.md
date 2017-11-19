@@ -1,5 +1,8 @@
 The endpoint goup responsible for most event-related operations, excluding those performed by the admin. 
+
 All routes must be prefixed by `<our server address>/api/v1/`.
+
+The responses are all JSON.
 
 
 # POST .../event
