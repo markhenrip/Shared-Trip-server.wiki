@@ -16,3 +16,21 @@ PUT [Update event information (without image)](https://github.com/markhenrip/Sha
 PUT [Update event image](https://github.com/markhenrip/Shared-Trip-server/wiki/Event#put-eventeventidupload)
 
 DELETE [Delete an event](https://github.com/markhenrip/Shared-Trip-server/wiki/Event#delete-eventeventid)
+
+# User
+
+POST [Create a user](https://github.com/markhenrip/Shared-Trip-server/wiki/User#post-user)
+
+GET [Basic information about a user](https://github.com/markhenrip/Shared-Trip-server/wiki/User#get-useruserid)
+
+GET [Basic information based on user's Facebook id](https://github.com/markhenrip/Shared-Trip-server/wiki/User#get-userfbuseridfacebookid)
+
+GET [Events that the user can see while browsing](https://github.com/markhenrip/Shared-Trip-server/wiki/User#get-useruseridbrowse)
+
+GET [Approval/ownership status for the user about an event](https://github.com/markhenrip/Shared-Trip-server/wiki/User#get-useruserideventeventidstatus)
+
+GET [The events which the user has requested to join or successfullyjoined](https://github.com/markhenrip/Shared-Trip-server/wiki/User#get-useruseridjoined)
+
+PUT [Update the user's profile description or birthday](https://github.com/markhenrip/Shared-Trip-server/wiki/User#put-useruserid)
+
+DELETE [Leave an event](https://github.com/markhenrip/Shared-Trip-server/wiki/User#delete-useruserideventeventid)
