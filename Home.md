@@ -25,6 +25,8 @@ GET [Basic information about a user](https://github.com/markhenrip/Shared-Trip-s
 
 GET [Basic information based on user's Facebook id](https://github.com/markhenrip/Shared-Trip-server/wiki/User#get-userfbuseridfacebookid)
 
+GET [Full user information based on Facebook or Google id if user exists](https://github.com/markhenrip/Shared-Trip-server/wiki/User#get-useruseridbrowse)
+
 GET [Events that the user can see while browsing](https://github.com/markhenrip/Shared-Trip-server/wiki/User#get-useruseridbrowse)
 
 GET [Approval/ownership status for the user about an event](https://github.com/markhenrip/Shared-Trip-server/wiki/User#get-useruserideventeventidstatus)
