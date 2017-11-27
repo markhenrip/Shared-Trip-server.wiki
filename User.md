@@ -5,14 +5,15 @@ All routes must be prefixed by `<our server address>/api/v1/`.
 The responses are all JSON.
 
 # POST .../user
-Creates the user. Currently only based on facebook information. if user already exists, then updates their information according to body. 
+Creates the user based on Facebook or Google information. If user already exists, then updates their information according to body. Returns all the available information. 
 
 Request body:
 
     {
-        "fb_id": <facebook id>(string <=50)
+        [optional if google_id is set] "fb_id": <Facebook id>(string <=50)
+        [optional if fb_id is set] "google_id": <Google id>(string <=50)
         "name": <user's name>(string <=50)
-        "gender": <the user's gender>(string <=10)
+        [optional] "gender": <the user's gender>(string <=10)
         [optional] "picture:" <user's profile picture URI>(string)
     }
 
@@ -20,7 +21,13 @@ Response body:
 
     {
         "id": <user id>(int)
-        "description": <user's description>(string <=100, null by default)
+        "name": <user's name>(string)
+        "gender": <user's gender>(string)
+        "birthdate": <user's birthday, null by default>(string)
+        "user_desc": <user's description>(string, null by default)
+        "user_pic": <user's profile picture URI>(string)
+        "fb_id": <user's Facebook id>(string)
+        "google_id":<user's Google id>(string)
     }
 
 # GET user/{userId}
@@ -49,6 +56,22 @@ Response body:
         "birthdate": <user's birthday, null by default>(string)
         "user_desc": <user's description>(string <=100, null by default)
         "user_pic": <user's profile picture URI>(string)
+    }
+
+# GET user/exists?{fb_id=}&{google_id=}
+Returns all available user data if they exist. Otherwise response body is empty. 
+
+Response body:
+
+    {
+        "id": <user id>(int)
+        "name": <user's name>(string)
+        "gender": <user's gender>(string)
+        "birthdate": <user's birthday, null by default>(string)
+        "user_desc": <user's description>(string, null by default)
+        "user_pic": <user's profile picture URI>(string)
+        "fb_id": <user's Facebook id>(string)
+        "google_id":<user's Google id>(string)
     }
 
 # GET user/{userId}/browse
